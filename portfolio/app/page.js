@@ -65,7 +65,7 @@ export default function Home() {
               <div className="flex items-center justify-center border-b border-[#243050] bg-[#0B1020] bg-[linear-gradient(135deg,rgba(91,140,255,.12),transparent_70%)] text-[#E8ECF5] font-semibold aspect-2/1 text-2xl">Bean Bag</div>
               <div>
                 <h3 className="font-bold text-xl pt-3 pl-3 pb-1">Bean Bag</h3>
-                <p className="text-[#9AA6C0] px-3 py-1">Product catalog for bean bags and floor loungers in Pakistan, with cart selection and direct ordering via WhatsApp.</p>
+                <p className="text-[#9AA6C0] px-3 py-1">Product catalog for bean bags in Pakistan, with cart selection and direct ordering via WhatsApp.</p>
                 <div className="flex gap-2 px-3 py-1 ">
                   <span className="text-[#5B8CFF] bg-[#5B8CFF]/12 text-sm rounded-2xl px-2 py-1">Next</span>
                   <span className="text-[#5B8CFF] bg-[#5B8CFF]/12 text-sm rounded-2xl px-2 py-1">Tailwind</span>
