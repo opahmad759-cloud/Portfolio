@@ -41,7 +41,7 @@ export default function Home() {
           </div>
           <div className="flex flex-wrap gap-20 mt-8">
             <div className="flex flex-col gap-1">
-              <b className="block font-bold text-3xl">3+</b>
+              <b className="block font-bold text-3xl">5+</b>
               <span className="text-[#9AA6C0]">Live projects</span>
             </div>
             <div className="flex flex-col gap-1">
@@ -58,8 +58,24 @@ export default function Home() {
         </div>
         <div className="mx-auto max-w-245 px-6 py-2">
           <h2 className="text-4xl font-bold mb-3">Projects</h2>
-          <div className="text-[#9AA6C0] font-medium max-w-xl my-3" id="project">Each project has a live demo and the source code.</div>
+          <div className="text-[#9AA6C0] font-medium max-w-xl my-3" id="project">Live demos for each project, with source code where available.</div>
           <div className="grid grid-cols-[repeat(auto-fill,minmax(290px,1fr))] gap-6 mt-8">
+            <artical className="flex  rounded-2xl bg-[#131A2E] border border-[#243050] overflow-hidden flex-col transition duration-250 hover:-translate-y-1.5 hover:border-[#5B8CFF] hover:shadow-[0_18px_40px_-18px_rgba(91,140,255,.35)]">
+
+              <div className="flex items-center justify-center border-b border-[#243050] bg-[#0B1020] bg-[linear-gradient(135deg,rgba(91,140,255,.12),transparent_70%)] text-[#E8ECF5] font-semibold aspect-2/1 text-2xl">Bean Bag</div>
+              <div>
+                <h3 className="font-bold text-xl pt-3 pl-3 pb-1">Bean Bag</h3>
+                <p className="text-[#9AA6C0] px-3 py-1">Product catalog for bean bags and floor loungers in Pakistan, with cart selection and direct ordering via WhatsApp.</p>
+                <div className="flex gap-2 px-3 py-1 ">
+                  <span className="text-[#5B8CFF] bg-[#5B8CFF]/12 text-sm rounded-2xl px-2 py-1">Next</span>
+                  <span className="text-[#5B8CFF] bg-[#5B8CFF]/12 text-sm rounded-2xl px-2 py-1">Tailwind</span>
+                  <span className="text-[#5B8CFF] bg-[#5B8CFF]/12 text-sm rounded-2xl px-2 py-1">Firebase</span>
+                </div>
+                <div className="flex gap-5 px-3 py-1 pb-3 font-semibold text-sm">
+                  <a href="https://beanbag.cloud/" className="border-b border-[#243050] font-semibold text-[#E8ECF5] transition-colors duration-300 hover:border-[#5B8CFF] hover:text-[#5B8CFF]">Live demo →</a>
+                </div>
+              </div>
+            </artical>
             <artical className="flex  rounded-2xl bg-[#131A2E] border border-[#243050] overflow-hidden flex-col transition duration-250 hover:-translate-y-1.5 hover:border-[#5B8CFF] hover:shadow-[0_18px_40px_-18px_rgba(91,140,255,.35)]">
 
               <div className="flex items-center justify-center border-b border-[#243050] bg-[#0B1020] bg-[linear-gradient(135deg,rgba(91,140,255,.12),transparent_70%)] text-[#E8ECF5] font-semibold aspect-2/1 text-2xl">SmashCart</div>
