@@ -33,8 +33,8 @@ export default function Home() {
             Open for work
           </span>
           <h1 className="scroll-mt-20 text-6xl font-bold">Hi, I'm <span className="bg-linear-to-r from-[#5B8CFF] to-[#9DB9FF] bg-clip-text text-transparent">Ahmad Mehboob</span></h1>
-          <p className="py-2 text-6xl font-bold max-w-3xl">I build clean websites with React.</p>
-          <p className="text-[#9AA6C0] font-medium max-w-xl my-3 py-1.5">Junior React developer looking for an internship where I can build real products and keep learning.</p>
+          <p className="py-2 text-6xl font-bold max-w-3xl">I build complete websites and online stores.</p>
+          <p className="text-[#9AA6C0] font-medium max-w-xl my-3 py-1.5">Full-stack developer working with Next.js, Node.js and MongoDB. I have launched live projects including a complete e-commerce store with admin panel and AI assistant. Available for freelance projects and internships.</p>
           <div className="flex gap-5 items-center mt-7">
             <a href="#project" className="bg-[#5B8CFF] py-3 px-4 text-[#0B1020] rounded-xl font-semibold cursor-pointer shadow-[0_6px_24px_-6px_rgba(91,140,255,.35)] transition hover:-translate-y-0.5 hover:shadow-[0_10px_30px_-6px_rgba(91,140,255,.35)]">See my projects</a>
             <a href="#contact" className='text-[#5B8CFF] border border-[#5B8CFF] py-3 px-4 rounded-xl hover:bg-[#5B8CFF]/12 font-semibold cursor-pointer transition-[transform,box-shadow,background-color] duration-200'>Get Contact</a>
@@ -45,8 +45,8 @@ export default function Home() {
               <span className="text-[#9AA6C0]">Live projects</span>
             </div>
             <div className="flex flex-col gap-1">
-              <b className="block font-bold text-3xl">React</b>
-              <span className="text-[#9AA6C0]">Main Skill</span>
+              <b className="block font-bold text-3xl">Full-Stack</b>
+              <span className="text-[#9AA6C0]">Next.js + Node.js</span>
             </div>
           </div>
         </div>
@@ -187,7 +187,7 @@ export default function Home() {
         </div>
         <div className="mx-auto max-w-245 px-6 py-2">
           <h2 className="text-4xl font-bold mb-3">About Me</h2>
-          <div className="text-[#9AA6C0] my-4 mb-6 font-medium max-w-xl" id="about">I’m Ahmad Mehboob, a React developer from Pakistan. I love building websites because every project is a chance to solve a real problem and learn something new. I code every day, and I’m looking for an internship where I can learn from a team and contribute to real projects.</div>
+          <div className="text-[#9AA6C0] my-4 mb-6 font-medium max-w-xl" id="about">I’m Ahmad Mehboob, a full-stack developer from Pakistan. I build websites and online stores end to end — design, backend, database and deployment — because every project is a chance to solve a real problem and learn something new. I code every day, and I’m available for freelance projects and internships where I can contribute to real products.</div>
           <div className="text-[#9AA6C0] my-4 mb-6 font-medium max-w-xl" id="about">I can give 8+ hours every day and I'm ready for real tasks and a small test project.</div>
         </div>
       </section>
